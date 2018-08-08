@@ -1,1 +1,1 @@
-Welcome to the vue-employees-app wikee!
+Welcome to the vue-employees-app wiki!
